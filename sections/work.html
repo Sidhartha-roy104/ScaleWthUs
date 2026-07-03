@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Work – Portfolio | ScaleWthUs</title>
+  <meta name="description" content="Explore our portfolio of websites, AI automation agents, and cinematic video productions built for real businesses.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    /* Page hero header */
+    #work-hero {
+      padding-top: 160px;
+      padding-bottom: 20px;
+      text-align: left;
+    }
+    #work-hero .work-hero-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    /* Full portfolio grid gets more breathing room on its own page */
+    #work-page-content {
+      background: linear-gradient(to bottom, transparent 0%, var(--deep) 100px, var(--deep) 100%);
+      padding-top: 48px;
+      padding-bottom: 120px;
+    }
+    /* Active nav link indicator */
+    .nav-links a { position: relative; }
+    .nav-links a.active-link {
+      color: var(--white) !important;
+      font-weight: 700;
+    }
+    .nav-links a.active-link::after {
+      content: '';
+      position: absolute;
+      bottom: -6px; left: 0;
+      width: 100%; height: 2px;
+      background: var(--blue);
+      border-radius: 2px;
+    }
+    /* Status badge for in-progress projects */
+    .work-status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 184, 0, 0.15);
+      color: #ffcf5c;
+      border: 1px solid rgba(255, 184, 0, 0.35);
+      margin-bottom: 12px;
+    }
+    .work-status-badge .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #ffcf5c;
+    }
+    /* Instagram link row inside social media cards */
+    .work-social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--blue-light);
+      margin-top: 14px;
+      text-decoration: none;
+    }
+    .work-social-link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <!-- Animated background grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo" aria-label="ScaleWthUs Home">
+        <img src="assets\logoXname.jpeg" alt="ScaleWthUs" style="height: 36px; object-fit: contain; border-radius: 4px;">
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="work.html" class="active-link">Works</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="index.html#blog">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle light/dark theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary" id="nav-cta-quote">Get a Quote →</a>
+      </div>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button class="mobile-close" id="mobile-close" aria-label="Close menu">✕</button>
+    <a href="index.html#services">Services</a>
+    <a href="work.html" style="color:var(--blue-light);">Work</a>
+    <a href="index.html#about">About</a>
+    <a href="team.html">Team</a>
+    <a href="index.html#blog">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+    <button id="theme-toggle-mobile" class="theme-btn-mobile" aria-label="Toggle light/dark theme">
+      Theme <span>🌙</span>
+    </button>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ── PAGE HEADER ── -->
+    <section id="work-hero" class="reveal">
+      <div class="container">
+        <div class="work-hero-inner">
+          <div>
+            <div class="section-label">Portfolio</div>
+            <h1 class="section-title">Our Works</h1>
+            <p class="section-sub">Real projects. Measurable results. Across web, AI automation, and social media.</p>
+          </div>
+          <a href="contact.html">Start a Project →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PORTFOLIO CONTENT ── -->
+    <section id="work-page-content" aria-label="Portfolio Projects">
+      <div class="container">
+
+        <!-- Filter buttons -->
+        <div class="work-filter reveal" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all"   id="filter-all">All Projects</button>
+          <button class="filter-btn"        data-filter="web"   id="filter-web">Web Dev</button>
+          <button class="filter-btn"        data-filter="ai"    id="filter-ai">AI &amp; Automation</button>
+          <button class="filter-btn"        data-filter="video" id="filter-video">Social &amp; Video</button>
+        </div>
+
+        <!-- Work grid -->
+        <div class="work-grid" id="work-grid">
+
+          <!-- 1: Hungry Bites — Instagram management -->
+          <article class="work-card reveal" data-cat="video">
+            <div class="work-card-thumb">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Hungry Bites Social Media Content" loading="lazy">
+            </div>
+            <div class="work-card-body">
+              <h3>Hungry Bites</h3>
+              <p>Full social media management for a food brand — content calendars, reels, and community engagement that grew followers and daily order inquiries.</p>
+              <div class="work-tags"><span class="tag">Social Media</span><span class="tag">Instagram</span><span class="tag">F&amp;B</span></div>
+              <a href="https://www.instagram.com/hungry_.bites?utm_source=qr" target="_blank" rel="noopener" class="work-social-link">View Instagram →</a>
+            </div>
+          </article>
+
+          <!-- 2: Little Masters Montessori — Instagram management -->
+          <article class="work-card reveal" style="transition-delay:0.05s" data-cat="video">
+            <div class="work-card-thumb">
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="Little Masters Montessori Social Media Content" loading="lazy">
+            </div>
+            <div class="work-card-body">
+              <h3>Little Masters Montessori</h3>
+              <p>Ongoing Instagram management for a Montessori school — classroom highlights, parent-facing updates, and admission-season campaigns.</p>
+              <div class="work-tags"><span class="tag">Social Media</span><span class="tag">Instagram</span><span class="tag">Education</span></div>
+              <a href="https://www.instagram.com/littlemasters.montessori?igsh=MXA1MzUyYzlqZXBqdQ==" target="_blank" rel="noopener" class="work-social-link">View Instagram →</a>
+            </div>
+          </article>
+          <article class="work-card reveal" style="transition-delay:0.05s" data-cat="social">
+  <div class="work-card-thumb">
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="ScaleWthUs Digital Agency" loading="lazy">
+  </div>
+  <div class="work-card-body">
+    <h3>ScaleWthUs Digital</h3>
+    <p>Building digital growth solutions for businesses through website development, AI automation, social media management, and professional media production. Helping brands establish a stronger online presence and generate quality leads.</p>
+    <div class="work-tags">
+      <span class="tag">Digital Agency</span>
+      <span class="tag">Business Growth</span>
+    </div>
+    <a href="https://www.instagram.com/scalewthus.digital" target="_blank" rel="noopener" class="work-social-link">
+      View Instagram →
+    </a>
+  </div>
+</article>
+
+          <!-- 3: Lead Generation & CRM Automation -->
+          <article class="work-card reveal" style="transition-delay:0.1s" data-cat="ai">
+            <div class="work-card-thumb">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Lead Generation and CRM Automation Dashboard" loading="lazy">
+            </div>
+            <div class="work-card-body">
+              <h3>Lead Generation &amp; CRM Automation</h3>
+              <p>An AI-powered n8n workflow that captures leads from websites and forms, automatically qualifies prospects, updates CRM records, and triggers personalized follow-ups — so no potential customer is missed.</p>
+              <div class="work-tags"><span class="tag">n8n</span><span class="tag">CRM</span><span class="tag">Lead Gen</span></div>
+            </div>
+          </article>
+
+          <!-- 4: AI Recruitment & Resume Screening -->
+          <article class="work-card reveal" style="transition-delay:0.15s" data-cat="ai">
+            <div class="work-card-thumb">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="AI Recruitment and Resume Screening System" loading="lazy">
+            </div>
+            <div class="work-card-body">
+              <h3>AI Recruitment &amp; Resume Screening</h3>
+              <p>An intelligent n8n recruitment platform that analyzes resumes against job descriptions, generates candidate match scores, identifies skill gaps, and creates personalized career roadmaps.</p>
+              <div class="work-tags"><span class="tag">n8n</span><span class="tag">AI Agent</span><span class="tag">HR Tech</span></div>
+            </div>
+          </article>
+
+          <!-- 5: HealthIQ -->
+          <article class="work-card reveal" style="transition-delay:0.2s" data-cat="ai">
+            <div class="work-card-thumb">
+              <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80" alt="HealthIQ AI Lab Report Assistant" loading="lazy">
+            </div>
+            <div class="work-card-body">
+              <h3>HealthIQ – AI Lab Report Assistant</h3>
+              <p>An AI-powered healthcare platform that analyzes medical lab reports, highlights abnormal results, explains health metrics in plain language, and delivers personalized health insights.</p>
+              <div class="work-tags"><span class="tag">Healthcare AI</span><span class="tag">RAG</span><span class="tag">Diagnostics</span></div>
+            </div>
+          </article>
+
+          <!-- 6: IARE College RAG Chatbot -->
+          <article class="work-card reveal" style="transition-delay:0.25s" data-cat="ai">
+            <div class="work-card-thumb">
+              <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80" alt="IARE College RAG Chatbot" loading="lazy">
+            </div>
+            <div class="work-card-body">
+              <div class="work-status-badge"><span class="dot"></span>Under Development</div>
+              <h3>IARE College RAG Chatbot</h3>
+              <p>An AI-powered college assistant using Retrieval-Augmented Generation to answer questions accurately from institutional documents, websites, and academic resources.</p>
+              <div class="work-tags"><span class="tag">RAG</span><span class="tag">Chatbot</span><span class="tag">Education</span></div>
+            </div>
+          </article>
+
+          <!-- 7: Smart Systems Website -->
+          <article class="work-card reveal" style="transition-delay:0.3s" data-cat="web">
+            <div class="work-card-thumb">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Smart Systems Corporate Website" loading="lazy">
+            </div>
+            <div class="work-card-body">
+               <div class="work-status-badge"><span class="dot"></span>Under Development</div>
+              <h3>Smart Systems Website</h3>
+              <p>A professional corporate website showcasing IT hardware, networking solutions, computing devices, printers, and storage — with product catalogs, service info, and lead generation built in.</p>
+              <div class="work-tags"><span class="tag">Web Dev</span><span class="tag">E-commerce</span><span class="tag">IT Hardware</span></div>
+            </div>
+          </article>
+
+          <!-- 8: Rubbish Revamp -->
+          <article class="work-card reveal" style="transition-delay:0.35s" data-cat="web">
+            <div class="work-card-thumb">
+              <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80" alt="Rubbish Revamp Scrap Management Platform" loading="lazy">
+            </div>
+            <div class="work-card-body">
+              <h3>Rubbish Revamp – Scrap Management</h3>
+              <p>A digital platform connecting households, businesses, and MSMEs with scrap collectors and recycling partners — enabling efficient waste management and recyclable material trading.</p>
+              <div class="work-tags"><span class="tag">Web App</span><span class="tag">Sustainability</span><span class="tag">Marketplace</span></div>
+            </div>
+          </article>
+
+        </div><!-- /#work-grid -->
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+         <div class="footer-brand">
+          <a href="#hero" class="logo" aria-label="ScaleWthUs Home">
+            <div class="logo-mark" aria-hidden="true" style="border:none;background:transparent;width:70px;height:70px; ">
+    <img src="assets/cropped_logo.jpeg"
+         alt="Logo Mark"
+         style="width:100%;height:50%;object-fit:contain;display:block; border-radius: 4px;">
+</div>
+            <img src="assets\logoXname.jpeg" alt="ScaleWthUs" style="height: 36px; object-fit: contain; border-radius: 4px;">
+          </a>
+          <p>Your end-to-end digital growth partner — websites, AI automation, and cinematic video production.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Services</h5>
+          <a href="index.html#services">Web Development</a>
+          <a href="index.html#services">AI &amp; Automation</a>
+          <a href="index.html#services">Video Production</a>
+          <a href="index.html#services">Drone Filming</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="index.html#about">About Us</a>
+          <a href="team.html">Our Team</a>
+          <a href="work.html">Portfolio</a>
+          <a href="index.html#blog">Blog</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>Get in Touch</h5>
+          <a href="mailto:hello@scalewthus.com">hello@scalewthus.com</a>
+          <a href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp Us</a>
+          <a href="contact.html">Get a Quote</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2025 ScaleWthUs. All rights reserved.</span>
+        <div style="display:flex;gap:20px;">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/reveal.js" defer></script>
+  <script src="js/navbar.js" defer></script>
+  <script src="js/portfolio-filter.js" defer></script>
+
+</body>
+</html>
