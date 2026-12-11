@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | ScaleWthUs</title>
+  <meta name="description" content="Read the ScaleWthUs privacy policy to understand how we collect, use, and protect your information across our website development, AI automation, and video production services.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    /* ── Legal page layout ── */
+    #legal-hero {
+      padding-top: 160px;
+      padding-bottom: 16px;
+    }
+
+    #legal-content {
+      background: linear-gradient(to bottom, transparent 0%, var(--deep) 100px, var(--deep) 100%);
+      padding-top: 40px;
+      padding-bottom: 100px;
+    }
+
+    .legal-updated {
+      color: var(--gray-2);
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .legal-wrapper {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card, rgba(255,255,255,0.02));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: clamp(28px, 5vw, 56px);
+    }
+
+    .legal-wrapper h2 {
+      font-size: clamp(19px, 2.4vw, 24px);
+      font-weight: 800;
+      margin-top: 40px;
+      margin-bottom: 14px;
+      color: var(--white);
+    }
+
+    .legal-wrapper h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .legal-wrapper h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-top: 22px;
+      margin-bottom: 10px;
+      color: var(--blue-light, var(--blue));
+    }
+
+    .legal-wrapper p,
+    .legal-wrapper li {
+      color: var(--gray-1);
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    .legal-wrapper ul {
+      margin: 10px 0 10px 20px;
+      padding: 0;
+      list-style: disc;
+    }
+
+    .legal-wrapper li {
+      margin-bottom: 8px;
+    }
+
+    .legal-wrapper a {
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: var(--transition);
+    }
+
+    .legal-wrapper a:hover {
+      color: var(--blue-light, var(--blue));
+    }
+
+    .legal-toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+      margin-bottom: 8px;
+    }
+
+    .legal-toc a {
+      font-size: 13px;
+      padding: 7px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--gray-1);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .legal-toc a:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .legal-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 36px 0;
+      border: none;
+    }
+
+    /* Active nav indicator */
+    .nav-links a { position: relative; }
+    .nav-links a.active-link {
+      color: var(--white) !important;
+      font-weight: 700;
+    }
+    .nav-links a.active-link::after {
+      content: '';
+      position: absolute;
+      bottom: -6px; left: 0;
+      width: 100%; height: 2px;
+      background: var(--blue);
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo" aria-label="ScaleWthUs Home">
+        <img src="assets\logoXname.jpeg" alt="ScaleWthUs" style="height: 36px; object-fit: contain; border-radius: 4px;">
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="index.html#blog">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle light/dark theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary" id="nav-cta-quote">Get a Quote →</a>
+      </div>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button class="mobile-close" id="mobile-close" aria-label="Close menu">&times;</button>
+    <a href="index.html#services">Services</a>
+    <a href="work.html">Work</a>
+    <a href="index.html#about">About</a>
+    <a href="team.html">Team</a>
+    <a href="index.html#blog">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+    <button id="theme-toggle-mobile" class="theme-btn-mobile" aria-label="Toggle light/dark theme">
+      Theme <span>🌙</span>
+    </button>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ── PAGE HEADER ── -->
+    <section id="legal-hero">
+      <div class="container">
+        <div class="section-label">Legal</div>
+        <h1 class="section-title">Privacy Policy</h1>
+        <p class="section-sub">How ScaleWthUs collects, uses, and protects your information.</p>
+        <p class="legal-updated">Last updated: July 4, 2026</p>
+      </div>
+    </section>
+
+    <!-- ── POLICY CONTENT ── -->
+    <section id="legal-content" aria-labelledby="privacy-policy-title">
+      <div class="container">
+        <div class="legal-wrapper">
+
+          <div class="legal-toc" aria-label="Table of contents">
+            <a href="#overview">Overview</a>
+            <a href="#info-we-collect">Information We Collect</a>
+            <a href="#how-we-use">How We Use It</a>
+            <a href="#sharing">Sharing</a>
+            <a href="#cookies">Cookies</a>
+            <a href="#third-party">Third-Party Tools</a>
+            <a href="#security">Security</a>
+            <a href="#retention">Retention</a>
+            <a href="#your-rights">Your Rights</a>
+            <a href="#children">Children</a>
+            <a href="#changes">Changes</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <h2 id="overview">1. Overview</h2>
+          <p>
+            ScaleWthUs ("we," "us," "our") provides web development, AI automation, and video &amp; social media production services. This Privacy Policy explains what information we collect through our website, WhatsApp, and email communications, how we use it, and the choices you have. By using our website or contacting us for a quote, you agree to the practices described here.
+          </p>
+
+          <h2 id="info-we-collect">2. Information We Collect</h2>
+          <p>We collect information in the following ways:</p>
+          <h3>Information you provide directly</h3>
+          <ul>
+            <li>Contact details submitted through our quote/contact form — name, email address, phone/WhatsApp number.</li>
+            <li>Project details — the service you're interested in, budget range, and description of your requirements.</li>
+            <li>Any information you share with us via email, WhatsApp, or during discovery calls.</li>
+          </ul>
+          <h3>Information collected automatically</h3>
+          <ul>
+            <li>Basic usage data such as pages visited, browser type, device type, and approximate location, typically gathered through standard analytics tools.</li>
+            <li>Cookies and similar technologies used to keep the site functioning smoothly (see Section 5).</li>
+          </ul>
+
+          <h2 id="how-we-use">3. How We Use Your Information</h2>
+          <p>We use the information we collect to:</p>
+          <ul>
+            <li>Respond to your inquiry and prepare a custom proposal, timeline, and pricing.</li>
+            <li>Communicate with you about your project via email or WhatsApp.</li>
+            <li>Deliver, maintain, and support the websites, automations, or video content we build for you.</li>
+            <li>Improve our website, services, and internal workflows (including our own n8n automation pipelines used for lead handling).</li>
+            <li>Comply with legal obligations where applicable.</li>
+          </ul>
+          <p>We do not sell your personal information.</p>
+
+          <h2 id="sharing">4. How We Share Information</h2>
+          <p>We only share your information in limited circumstances:</p>
+          <ul>
+            <li><strong>Service providers:</strong> tools we use to run our business, such as email providers, WhatsApp Business, automation platforms (e.g., n8n), and hosting/analytics providers, which process data on our behalf.</li>
+            <li><strong>Legal requirements:</strong> if required to comply with a legal obligation, court order, or to protect our rights.</li>
+            <li><strong>Business transfers:</strong> if ScaleWthUs undergoes a merger, acquisition, or restructuring, information may be transferred as part of that transaction.</li>
+          </ul>
+          <p>We do not share your information with third parties for their own marketing purposes.</p>
+
+          <h2 id="cookies">5. Cookies &amp; Tracking</h2>
+          <p>
+            Our website may use cookies and similar technologies to remember your theme preference (light/dark mode), understand how visitors use the site, and improve performance. You can disable cookies through your browser settings, though some site features may not work as intended if you do.
+          </p>
+
+          <h2 id="third-party">6. Third-Party Tools We Use</h2>
+          <p>To operate our business and deliver services, we rely on select third-party tools, which have their own privacy practices:</p>
+          <ul>
+            <li>WhatsApp Business — for direct client communication.</li>
+            <li>Email services (e.g., Gmail) — for correspondence and automated lead notifications.</li>
+            <li>n8n and related automation tooling — for internal lead-routing workflows.</li>
+            <li>Website hosting and analytics providers.</li>
+          </ul>
+          <p>We encourage you to review the privacy policies of these third-party services for more detail on their own data practices.</p>
+
+          <h2 id="security">7. Data Security</h2>
+          <p>
+            We take reasonable technical and organizational measures to protect the information you share with us from unauthorized access, alteration, disclosure, or destruction. However, no method of transmission or storage is 100% secure, and we cannot guarantee absolute security.
+          </p>
+
+          <h2 id="retention">8. Data Retention</h2>
+          <p>
+            We retain personal information for as long as necessary to respond to your inquiry, deliver our services, maintain business records, and comply with legal obligations. If you'd like your information deleted sooner, you can reach out using the contact details below.
+          </p>
+
+          <h2 id="your-rights">9. Your Rights &amp; Choices</h2>
+          <p>Depending on your location, you may have the right to:</p>
+          <ul>
+            <li>Request access to the personal information we hold about you.</li>
+            <li>Request correction or deletion of your information.</li>
+            <li>Opt out of promotional communications at any time.</li>
+            <li>Withdraw consent where processing is based on consent.</li>
+          </ul>
+          <p>To exercise any of these rights, contact us at <a href="mailto:scalewthus@gmail.com">scalewthus@gmail.com</a>.</p>
+
+          <h2 id="children">10. Children's Privacy</h2>
+          <p>
+            Our services are intended for businesses and individuals aged 18 and older. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us so we can remove it.
+          </p>
+
+          <h2 id="changes">11. Changes to This Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect changes in our practices or for legal, operational, or regulatory reasons. The "Last updated" date at the top of this page will reflect the most recent revision. We encourage you to review this page periodically.
+          </p>
+
+          <hr class="legal-divider">
+
+          <h2 id="contact">12. Contact Us</h2>
+          <p>If you have any questions about this Privacy Policy or how we handle your information, reach out to us:</p>
+          <ul>
+            <li>Email: <a href="mailto:scalewthus@gmail.com">scalewthus@gmail.com</a></li>
+            <li>WhatsApp: <a href="https://wa.me/917671848424" target="_blank" rel="noopener">+91 7671848424</a></li>
+            <li>Location: Tekkali, Srikakulam, Andhra Pradesh — Remote Friendly</li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#hero" class="logo" aria-label="ScaleWthUs Home">
+            <div class="logo-mark" aria-hidden="true" style="border:none;background:transparent;width:70px;height:70px; ">
+    <img src="assets/cropped_logo.jpeg"
+         alt="Logo Mark"
+         style="width:100%;height:50%;object-fit:contain;display:block; border-radius: 4px;">
+</div>
+            <img src="assets\logoXname.jpeg" alt="ScaleWthUs" style="height: 36px; object-fit: contain; border-radius: 4px;">
+          </a>
+          <p>Your end-to-end digital growth partner — websites, AI automation, and cinematic video production.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Services</h5>
+          <a href="index.html#services">Web Development</a>
+          <a href="index.html#services">AI &amp; Automation</a>
+          <a href="index.html#services">Video Production</a>
+          <a href="index.html#services">Drone Filming</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="index.html#about">About Us</a>
+          <a href="team.html">Our Team</a>
+          <a href="work.html">Portfolio</a>
+          <a href="index.html#blog">Blog</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>Get in Touch</h5>
+          <a href="mailto:scalewthus@gmail.com">scalewthus@gmail.com</a>
+          <a href="https://wa.me/+917671848424" target="_blank" rel="noopener">WhatsApp Us</a>
+          <a href="contact.html">Discovery Call →</a>
+        </div>
+
+      </div>
+<center>
+      <div class="footer-bottom">
+        <span><center>© 2026 ScaleWthUs. All rights reserved.</center></span>
+        <div style="display:flex;gap:20px;">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-and-conditions.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    </center>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/navbar.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="58yw9V57IoBQY3cWosmwKfm_7PTrGP8aRWcF57VZNRw" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- ── SEO Meta ─────────────────────────────────────────────────────────── -->
+  <meta name="description" content="ScaleWthUs – Professional web development, AI automation agents, and cinematic video production. Built by a specialist team including Sidhartha Rachakonda (IARE), helping businesses scale with technology.">
+  <meta name="keywords"    content="ScaleWthUs, web development, AI agents, n8n automation, video production, drone filming, freelance agency, Hyderabad, India, Sidhartha Rachakonda, Siddhartha Rachakonda, Sidhartha Rachakonda IARE, Institute of Aeronautical Engineering">
+  <meta name="author"      content="ScaleWthUs, Sidhartha Rachakonda">
+  <meta name="robots"      content="index, follow">
+  <link rel="canonical"    href="https://scalewthus.com/">
+
+  <!-- ── Open Graph ───────────────────────────────────────────────────────── -->
+  <meta property="og:title"       content="ScaleWthUs – Scale With Purpose">
+  <meta property="og:description" content="We build websites, AI automation agents, and cinematic videos for businesses ready to grow.">
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://scalewthus.com">
+  <!-- [DEMO CONTENT] Replace with real OG image when available -->
+  <meta property="og:image"       content="https://scalewthus.com/og-image.jpg">
+
+  <!-- ── Twitter Card ─────────────────────────────────────────────────────── -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="ScaleWthUs – Scale With Purpose">
+  <meta name="twitter:description" content="Web development, AI automation agents, and cinematic video production by ScaleWthUs.">
+  <meta name="twitter:image"       content="https://scalewthus.com/og-image.jpg">
+
+  <title>ScaleWthUs – Scale With Purpose</title>
+
+  <!-- ── Structured Data / Schema.org ─────────────────────────────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "ScaleWthUs",
+        "url": "https://scalewthus.com",
+        "logo": "https://scalewthus.com/logo.png",
+        "description": "Professional web development, AI automation, and video production agency",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "hello@scalewthus.com",
+          "telephone": "+91-98765-43210"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hyderabad",
+          "addressRegion": "Telangana",
+          "addressCountry": "IN"
+        },
+        "member": {
+          "@id": "https://scalewthus.com/team.html#sidhartha-rachakonda"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/scalewthus",
+          "https://www.instagram.com/scalewthus",
+          "https://www.youtube.com/@scalewthus"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://scalewthus.com/team.html#sidhartha-rachakonda",
+        "name": "Sidhartha Rachakonda",
+        "alternateName": ["Siddhartha Rachakonda"],
+        "jobTitle": "Automation Engineer & Full-Stack Developer",
+        "description": "Sidhartha Rachakonda is an Automation Engineer and Full-Stack Developer at ScaleWthUs from IARE (Institute of Aeronautical Engineering), Hyderabad, specializing in AI automation, n8n workflows, RAG chatbots, and full-stack web development.",
+        "url": "https://scalewthus.com/team.html",
+        "sameAs": [
+          "https://www.linkedin.com/in/sidhartha-rachakonda-8511692b1"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "ScaleWthUs",
+          "url": "https://scalewthus.com"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Institute of Aeronautical Engineering (IARE)",
+          "sameAs": "https://www.iare.ac.in/"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hyderabad",
+          "addressRegion": "Telangana",
+          "addressCountry": "IN"
+        },
+        "knowsAbout": [
+          "AI Automation",
+          "n8n Workflows",
+          "Full-Stack Web Development",
+          "RAG Chatbots",
+          "UI/UX Design",
+          "System Integration"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       CSS — Load order matters:
+       1. main.css      : tokens, reset, utilities, global components
+       2. navbar.css    : navigation bar
+       3. hero.css      : hero section
+       4. services.css  : service cards
+       5. portfolio.css : work grid + gallery
+       6. animations.css: keyframes + reveal class
+       7. responsive.css: media queries (always last)
+  ════════════════════════════════════════════════════════════════════════ -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Animated background grid (decorative) -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+
+      <!-- Logo -->
+      <a href="#hero" class="logo" aria-label="ScaleWthUs Home">
+        <img src="assets\logoXname.jpeg" alt="ScaleWthUs" style="height: 36px; object-fit: contain; border-radius: 4px;">
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="work.html">Works</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Desktop CTA button -->
+      <div class="nav-cta">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle light/dark theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary" id="nav-cta-quote">Discovery Call →</a>
+      </div>
+
+      <!-- Hamburger (mobile only) -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- Mobile navigation overlay -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button class="mobile-close" id="mobile-close" aria-label="Close menu">&times;</button>
+    <a href="index.html#services">Services</a>
+    <a href="work.html">Works</a>
+    <a href="#about">About</a>
+    <a href="team.html">Team</a>
+    <a href="#blog">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Discovery Call</a>
+    <button id="theme-toggle-mobile" class="theme-btn-mobile" aria-label="Toggle light/dark theme">
+      Theme <span>🌙</span>
+    </button>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       MAIN CONTENT — HTML sections are inlined here for single-file serving.
+       In a build pipeline (e.g. Vite / Astro / Next.js) these would be
+       imported as components. The /sections/ directory contains the source
+       partial files for reference and CMS integration.
+  ════════════════════════════════════════════════════════════════════════ -->
+  <main id="main-content">
+
+    <!-- ── HERO + TICKER ──────────────────────────────────────────────────── -->
+    <!-- Source: sections/hero.html -->
+    <section id="hero" aria-label="Hero">
+      <div class="hero-glow"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <div class="hero-eyebrow-line"></div>
+            <span>Websites · AI Agents · Social media management</span>
+          </div>
+          <h1 class="hero-title">
+            We Build Things That<br>
+            <span class="accent underline-wrap">Scale Your Business</span>
+          </h1>
+          <p class="hero-desc">
+            From custom websites and intelligent AI automation to cinematic drone footage —
+            ScaleWthUs is your end-to-end growth partner for the digital era.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-primary" id="hero-cta-quote">Discovery Call →</a>
+            <a href="work.html"  class="btn btn-outline"  id="hero-cta-work">See Our Work</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-num">30<span>+</span></div>
+              <div class="stat-label">Projects Delivered</div>
+            </div>
+            <div>
+              <div class="stat-num">10<span>+</span></div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+            <div>
+              <div class="stat-num">3<span>×</span></div>
+              <div class="stat-label">Avg. Lead Increase</div>
+            </div>
+            <div>
+              <div class="stat-num">5</div>
+              <div class="stat-label">Industries Served</div>
+            </div>
+          </div>
+        </div>
+        <!-- /.hero-content -->
+
+       <!-- Floating Logo (Desktop only) -->
+<div class="hero-logo-right reveal" style="transition-delay:0.15s;">
+    <div class="hero-logo-glow"></div>
+    <img src="assets/cropped_logo.jpeg"
+         alt="ScaleWthUs Emblem Logo"
+         style="
+            background: transparent;
+            mix-blend-mode: screen;
+            object-fit: contain;
+            filter: drop-shadow(0 0 20px rgba(31,94,255,.45));
+         ">
+</div>
+
+      </div><!-- /.container -->
+    </section>
+
+    <div id="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-item"><span class="ticker-dot"></span>Web Development</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>AI Automation</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>Drone Footage</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>Video Editing</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>n8n Workflows</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>SEO Strategy</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>Lead Generation</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>Brand Identity</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>Web Development</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>AI Automation</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>Drone Footage</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>Video Editing</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>n8n Workflows</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>SEO Strategy</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>Lead Generation</div>
+        <div class="ticker-item"><span class="ticker-dot"></span>Brand Identity</div>
+      </div>
+    </div>
+
+    <!-- ── SERVICES ────────────────────────────────────────────────────────── -->
+    <!-- Source: sections/services.html -->
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="services-header">
+          <div class="section-label">What We Offer</div>
+          <h2 class="section-title" id="services-title">One Team <br>Three Specializations</h2>
+          <p class="section-sub">
+Everything your business needs to grow online — modern websites, intelligent automation systems, and engaging visual content, delivered by one dedicated team.
+</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal" aria-label="Web Development Service">
+            <div class="service-icon">
+              <!-- Globe SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>High-performance websites engineered for conversions — not just aesthetics. From landing pages to complex web apps, built for speed and SEO.</p>
+            <div class="service-features">
+              <div class="service-feat">Custom React / Next.js websites</div>
+              <div class="service-feat">E-commerce &amp; booking systems</div>
+              <div class="service-feat">Mobile-first, SEO-optimized</div>
+              <div class="service-feat">CMS integration &amp; maintenance</div>
+            </div>
+          </article>
+          <article class="service-card reveal" style="transition-delay:0.1s" aria-label="AI Agents & Automation Service">
+            <div class="service-icon">
+              <!-- CPU/AI Chip SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <rect x="9" y="9" width="6" height="6"></rect>
+                <line x1="9" y1="1" x2="9" y2="4"></line>
+                <line x1="15" y1="1" x2="15" y2="4"></line>
+                <line x1="9" y1="20" x2="9" y2="23"></line>
+                <line x1="15" y1="20" x2="15" y2="23"></line>
+                <line x1="20" y1="9" x2="23" y2="9"></line>
+                <line x1="20" y1="15" x2="23" y2="15"></line>
+                <line x1="1" y1="9" x2="4" y2="9"></line>
+                <line x1="1" y1="15" x2="4" y2="15"></line>
+              </svg>
+            </div>
+            <h3>AI Agents &amp; Automation</h3>
+            <p>Intelligent n8n workflows that replace repetitive tasks — lead capture, follow-ups, reporting, scheduling. Your business working 24/7.</p>
+            <div class="service-features">
+              <div class="service-feat">n8n workflow automation</div>
+              <div class="service-feat">AI chatbots &amp; lead bots</div>
+              <div class="service-feat">CRM &amp; email integrations</div>
+              <div class="service-feat">Custom AI agent pipelines</div>
+            </div>
+          </article>
+          <article class="service-card reveal" style="transition-delay:0.2s" aria-label="Video Production Service">
+            <div class="service-icon">
+              <!-- Video Camera SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 7l-7 5 7 5V7z"></path>
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+              </svg>
+            </div>
+            <h3>Social media management</h3>
+            <p>Cinematic storytelling with our own cameras, drones, and editing suite. Property tours, brand films, reels — content that converts scrollers to buyers.</p>
+            <div class="service-features">
+              <div class="service-feat">Drone aerial cinematography</div>
+              <div class="service-feat">Brand &amp; product videos</div>
+              <div class="service-feat">Social media reels &amp; shorts</div>
+              <div class="service-feat">Corporate event coverage</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section id="team-video" class="section" aria-labelledby="team-video-title">
+  <div class="container">
+
+    <div class="services-header">
+      <div class="section-label">Meet The Team</div>
+      <h2 class="section-title" id="team-video-title">
+        The Faces Behind <br> ScaleWthUs
+      </h2>
+      <p class="section-sub">
+        Real people. Real ideas. Real results. Get a glimpse of the team
+        driving creativity, technology, automation, and business growth.
+      </p>
+    </div>
+<div style="display:flex;justify-content:center;margin-top:50px;">
+
+    <div
+      style="
+        position:relative;
+        width:min(800px,90%);
+        border-radius:24px;
+        overflow:hidden;
+        box-shadow:0 20px 50px rgba(0,0,0,.35);
+    ">
+
+        <video
+            id="teamVideo"
+            autoplay
+            muted
+            loop
+            playsinline
+            style="
+                width:100%;
+                display:block;
+            ">
+            <source src="assets/team_video.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+</div>
+
+<div style="display:flex;justify-content:center;margin-top:18px;">
+  <button
+    onclick="enableSound()"
+    style="
+      border:none;
+      border-radius:999px;
+      padding:12px 20px;
+      font-size:15px;
+      font-weight:700;
+      color:#fff;
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      box-shadow:0 10px 24px rgba(2,6,23,.35);
+      cursor:pointer;
+    ">
+    🔊 Enable Sound
+  </button>
+</div>
+   
+
+  </div>
+</section>
+    <!-- ── WHAT WE DO ──────────────────────────────────────────────────────── -->
+    <section id="what-we-do" class="section" aria-labelledby="wwd-title">
+      <div class="container">
+        <div class="wwd-grid">
+          <div class="wwd-visual reveal">
+            <div class="wwd-big-card">
+              <div class="wwd-big-card-bg"></div>
+              <div class="section-label">Our Process</div>
+              <h3 style="font-family:var(--font-display);font-size:26px;font-weight:800;margin-bottom:28px;">From Idea to Impact</h3>
+              <div class="process-step">
+                <div class="step-num">01</div>
+                <div class="step-content"><h4>Discovery Call</h4><p>We understand your goals, audience, and competitors in depth.</p></div>
+              </div>
+              <div class="process-step">
+                <div class="step-num">02</div>
+                <div class="step-content"><h4>Strategy &amp; Proposal</h4><p>Custom roadmap with clear deliverables, timeline, and pricing.</p></div>
+              </div>
+              <div class="process-step">
+                <div class="step-num">03</div>
+                <div class="step-content"><h4>Build &amp; Execute</h4><p>Expert team delivers with weekly updates and milestone reviews.</p></div>
+              </div>
+              <div class="process-step">
+                <div class="step-num">04</div>
+                <div class="step-content"><h4>Launch &amp; Support</h4><p>Go live with confidence. We stay on for performance and iteration.</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal" style="transition-delay:0.15s">
+            <div class="section-label">What We Do</div>
+            <h2 class="section-title" id="wwd-title">We Execute,<br>You Grow.</h2>
+            <p class="section-sub" style="margin-bottom:32px;">Whether you need a website, AI automation, social media management, or professional video production, we handle everything from planning to delivery so you can focus on running your business.</p>
+            <p class="section-sub" style="margin-bottom:32px;">
+            <div class="wwd-items">
+              <div class="wwd-item">
+                <div class="wwd-item-icon">
+                  <!-- Target/Bullseye SVG -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <circle cx="12" cy="12" r="6"></circle>
+                    <circle cx="12" cy="12" r="2"></circle>
+                  </svg>
+                </div>
+                <div><h4>We Understand Your Business</h4><p>We learn about your goals, customers, and requirements before starting any project.</p></div>
+              </div>
+              <div class="wwd-item">
+                <div class="wwd-item-icon">
+                  <!-- Lightning Bolt SVG -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                </div>
+                <div><h4>We Build The Right Solution</h4><p>From websites and AI automations to content creation and marketing, we create solutions tailored to your needs.</p></div>
+              </div>
+              <div class="wwd-item">
+                <div class="wwd-item-icon">
+                  <!-- Bar Chart SVG -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                  </svg>
+                </div>
+                <div><h4>We Support Your Growth</h4><p>After launch, we continue to provide updates, improvements, and support whenever needed.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CLIENTS ───────────────────────────────────────────────────────────
+    <section id="clients" class="section" aria-labelledby="clients-title">
+      <div class="container">
+        <div class="clients-header reveal">
+          <div class="section-label">Trusted By</div>
+          <h2 class="section-title" id="clients-title">Industries We've Scaled</h2>
+          <p class="section-sub">Our work spans across sectors — every domain has unique challenges, and we build solutions that match them exactly.</p>
+        </div>
+        <div class="client-domains">
+          <div class="client-domain-card reveal">
+            <div class="client-domain-icon">
+              <img src="C:/Users/siddh/.gemini/antigravity/brain/b21daf0e-16be-4e3e-83ef-98e0feb50d81/industry_hospital_1782534571925.png" alt="Hospital and Healthcare Icon" loading="lazy">
+            </div>
+            <h4>Hospitals &amp; Clinics</h4>
+            <p>Patient portals, appointment bots, digital presence</p>
+          </div>
+          <div class="client-domain-card reveal" style="transition-delay:0.05s">
+            <div class="client-domain-icon">
+              <img src="C:/Users/siddh/.gemini/antigravity/brain/b21daf0e-16be-4e3e-83ef-98e0feb50d81/industry_school_1782534584263.png" alt="School and Education Icon" loading="lazy">
+            </div>
+            <h4>Schools &amp; Institutes</h4>
+            <p>Admission portals, parent apps, e-learning platforms</p>
+          </div>
+          <div class="client-domain-card reveal" style="transition-delay:0.1s">
+            <div class="client-domain-icon">
+              <img src="C:/Users/siddh/.gemini/antigravity/brain/b21daf0e-16be-4e3e-83ef-98e0feb50d81/industry_realestate_1782534594067.png" alt="Real Estate Icon" loading="lazy">
+            </div>
+            <h4>Real Estate</h4>
+            <p>Property tours, drone videos, lead capture sites</p>
+          </div>
+          <div class="client-domain-card reveal" style="transition-delay:0.15s">
+            <div class="client-domain-icon">
+              <img src="C:/Users/siddh/.gemini/antigravity/brain/b21daf0e-16be-4e3e-83ef-98e0feb50d81/industry_business_1782534604251.png" alt="Business and Startup Icon" loading="lazy">
+            </div>
+            <h4>Businesses &amp; Startups</h4>
+            <p>Brand websites, AI agents, workflow automation</p>
+          </div>
+          <div class="client-domain-card reveal" style="transition-delay:0.2s">
+            <div class="client-domain-icon">
+              <img src="C:/Users/siddh/.gemini/antigravity/brain/b21daf0e-16be-4e3e-83ef-98e0feb50d81/industry_retail_1782534613712.png" alt="Retail and Shop Icon" loading="lazy">
+            </div>
+            <h4>Shops &amp; Retail</h4>
+            <p>E-commerce stores, inventory bots, social video ads</p>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ── PORTFOLIO SECTION MOVED TO work.html ── -->
+    <section id="why" class="section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="why-grid">
+          <div class="reveal">
+            <div class="section-label">Why ScaleWthUs</div>
+            <h2 class="section-title" id="why-title">Built Different,<br>For a Reason</h2>
+            <p class="section-sub" style="margin-bottom:40px;">We're not a template agency. Every project starts from your goals, not a pre-built package.</p>
+            <div class="why-list">
+              <div class="why-item">
+                <div class="why-icon">
+                  <!-- Bulb/Idea SVG -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 18h6"></path>
+                    <path d="M10 22h4"></path>
+                    <path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7z"></path>
+                  </svg>
+                </div>
+                <div><h4>Strategy Before Execution</h4><p>We map your customer journey and market position before writing a single line of code or shooting a frame.</p></div>
+              </div>
+              <div class="why-item">
+                <div class="why-icon">
+                  <!-- Link SVG -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                  </svg>
+                </div>
+                <div><h4>Integrated Services</h4><p>Web, AI, and video working together as one system — not three separate vendors who never talk to each other.</p></div>
+              </div>
+              <div class="why-item">
+                <div class="why-icon">
+                  <!-- Tracking Eye SVG -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                </div>
+                <div><h4>Delivery You Can Track</h4><p>Weekly progress updates, shared project boards, and a single point of contact. Zero guesswork.</p></div>
+              </div>
+              <div class="why-item">
+                <div class="why-icon">
+                  <!-- Tag SVG -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                    <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                  </svg>
+                </div>
+                <div><h4>Pricing That Makes Sense</h4><p>Transparent, project-based pricing with no retainer traps. Pay for what you need, when you need it.</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="why-visual reveal" style="transition-delay:0.15s">
+            <div class="why-stat-card"><div class="why-stat-num">99%</div><div class="why-stat-label">Client Satisfaction Rate</div></div>
+            <div class="why-stat-card"><div class="why-stat-num">30+</div><div class="why-stat-label">Projects Shipped</div></div>
+            <div class="why-stat-card"><div class="why-stat-num">3×</div><div class="why-stat-label">Avg. Lead Growth</div></div>
+            <div class="why-stat-card"><div class="why-stat-num">24hr</div><div class="why-stat-label">Response Time</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TEAM SECTION MOVED TO team.html ── -->
+
+  
+
+    <!-- GALLERY -->
+    <!-- Source: sections/gallery.html -->
+  <!-- GALLERY -->
+    <!-- Source: sections/gallery.html -->
+    <section id="gallery" class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div style="margin-bottom:48px;" class="reveal">
+          <div class="section-label">Our Capabilities</div>
+<h2 class="section-title" id="gallery-title">What We Can Create</h2>
+<p class="section-sub">
+Explore a visual showcase of the websites, AI automations, digital experiences, and media productions our team is capable of designing, building, and delivering.
+</p>
+        </div>
+        <div class="gallery-grid" role="list">
+
+          <!-- Item 1: Hospital Website (hero tile) -->
+          <div class="gallery-item gi-1 reveal" role="listitem" aria-label="LifeCare Hospital Website">
+           <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80"
+                 alt="LifeCare Hospital Website UI" loading="lazy">
+            <div class="gallery-tag tag-web">Web</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">LifeCare Hospital Website</span>
+              <span class="gallery-sub">Booking &amp; patient portal</span>
+            </div>
+          </div>
+
+          <!-- Item 2: Aerial Drone Villa -->
+          <div class="gallery-item gi-2 reveal" role="listitem" aria-label="Aerial Villa Shoot" style="transition-delay:0.05s;">
+            <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80"
+                 alt="Luxury Villa Aerial Drone Shot" loading="lazy">
+            <div class="gallery-tag tag-video">Video</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">Aerial Villa Shoot</span>
+              <span class="gallery-sub">Drone cinematography</span>
+            </div>
+          </div>
+
+          <!-- Item 3: AI Workflow Dashboard -->
+          <div class="gallery-item gi-3 reveal" role="listitem" aria-label="Real Estate AI Workflow" style="transition-delay:0.1s;">
+            <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+                 alt="n8n AI Workflow Automation Dashboard" loading="lazy">
+            <div class="gallery-tag tag-ai">Automation</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">Real Estate AI Workflow</span>
+              <span class="gallery-sub">n8n automation pipeline</span>
+            </div>
+          </div>
+
+          <!-- Item 4: Restaurant Film -->
+          <div class="gallery-item gi-4 reveal" role="listitem" aria-label="Restaurant Brand Film" style="transition-delay:0.15s;">
+            <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+                 alt="Cinematic Restaurant Brand Film" loading="lazy">
+            <div class="gallery-tag tag-video">Video</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">Restaurant Brand Film</span>
+              <span class="gallery-sub">Cinematic storytelling</span>
+            </div>
+          </div>
+
+          <!-- Item 5: Academy Portal -->
+          <div class="gallery-item gi-5 reveal" role="listitem" aria-label="BrightPath Academy Portal" style="transition-delay:0.2s;">
+            <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+                 alt="BrightPath Academy Student Portal" loading="lazy">
+            <div class="gallery-tag tag-web">Web</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">BrightPath Academy Portal</span>
+              <span class="gallery-sub">Student dashboard</span>
+            </div>
+          </div>
+
+          <!-- Item 6: Social Reel Production -->
+          <div class="gallery-item gi-6 reveal" role="listitem" aria-label="Social Reel Production" style="transition-delay:0.25s;">
+            <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=80"
+                 alt="Social Media Video Production Studio" loading="lazy">
+            <div class="gallery-tag tag-video">Video</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">Social Reel Production</span>
+              <span class="gallery-sub">Short-form content</span>
+            </div>
+          </div>
+
+          <!-- Item 7: Inventory AI Bot -->
+          <div class="gallery-item gi-7 reveal" role="listitem" aria-label="Inventory AI Bot" style="transition-delay:0.3s;">
+            <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80"
+                 alt="Retail Inventory AI Bot Dashboard" loading="lazy">
+            <div class="gallery-tag tag-ai">Automation</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">Inventory AI Bot</span>
+              <span class="gallery-sub">Retail stock automation</span>
+            </div>
+          </div>
+
+          <!-- Item 8: Corporate Event Coverage -->
+          <div class="gallery-item gi-8 reveal" role="listitem" aria-label="Corporate Event Coverage" style="transition-delay:0.35s;">
+            <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
+                 alt="Corporate Event Video Production" loading="lazy">
+            <div class="gallery-tag tag-video">Video</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">Corporate Event Coverage</span>
+              <span class="gallery-sub">Full-day event capture</span>
+            </div>
+          </div>
+
+          <!-- Item 9: AI Sales Agent -->
+          <div class="gallery-item gi-9 reveal" role="listitem" aria-label="AI Sales Agent" style="transition-delay:0.4s;">
+            <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=800&q=80"
+                 alt="AI Sales Agent Handoff" loading="lazy">
+            <div class="gallery-tag tag-agent">AI Agent</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">AI Sales Agent</span>
+              <span class="gallery-sub">Lead qualification bot</span>
+            </div>
+          </div>
+
+          <!-- Item 10: Support AI Agent -->
+          <div class="gallery-item gi-10 reveal" role="listitem" aria-label="Customer Support AI Agent" style="transition-delay:0.45s;">
+            <img class="gallery-img"
+                 src="https://images.unsplash.com/photo-1591453089816-0fbb971b454c?auto=format&fit=crop&w=800&q=80"
+                 alt="Customer Support AI Agent" loading="lazy">
+            <div class="gallery-tag tag-agent">AI Agent</div>
+            <div class="gallery-overlay">
+              <span class="gallery-sub">Support AI Agent</span>
+              <span class="gallery-sub">24/7 customer handling</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+<!-- 
+     BLOG 
+    <section id="blog" class="section" aria-labelledby="blog-title">
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;" class="reveal">
+          <div><div class="section-label">Insights</div><h2 class="section-title" id="blog-title">From the Blog</h2></div>
+          <a href="#" class="btn btn-outline" id="blog-all-link">All Articles →</a>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card reveal">
+            <div class="blog-thumb">🌐</div>
+            <div class="blog-body">
+              <div class="blog-cat">Web Development</div>
+              <h3>Why Every Business Needs a Next.js Website in 2025</h3>
+              <p>Server-side rendering, edge functions, and SEO built-in — here's why Next.js is the smart choice for conversion-focused sites.</p>
+              <div class="blog-meta"><span>June 2025</span><span>5 min read</span></div>
+            </div>
+          </article>
+          <article class="blog-card reveal" style="transition-delay:0.1s">
+            <div class="blog-thumb">🤖</div>
+            <div class="blog-body">
+              <div class="blog-cat">AI Automation</div>
+              <h3>How n8n Can Replace Your Entire Sales Follow-Up Team</h3>
+              <p>A step-by-step guide to building a lead qualification pipeline that works around the clock — no developers required.</p>
+              <div class="blog-meta"><span>May 2025</span><span>7 min read</span></div>
+            </div>
+          </article>
+          <article class="blog-card reveal" style="transition-delay:0.2s">
+            <div class="blog-thumb">🎬</div>
+            <div class="blog-body">
+              <div class="blog-cat">Video Production</div>
+              <h3>Drone Videos That Sell: What Real Estate Agencies Get Wrong</h3>
+              <p>Most property drone videos are boring fly-overs. Here's how cinematic storytelling sells inventory 3× faster.</p>
+              <div class="blog-meta"><span>April 2025</span><span>6 min read</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ── QUOTE + CONTACT SECTIONS MOVED TO contact.html ── -->
+  <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="testimonials-header reveal">
+          <div class="section-label">Client Stories</div>
+          <h2 class="section-title" id="testimonials-title">What Our Clients Say</h2>
+          <p class="section-sub">Real feedback from hospitals, real estate agencies, schools, and startups we've helped scale.</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">ScaleWthUs built our hospital website in under 3 weeks. Online appointment bookings went up 40% in the first month. The team was professional and communicated every step of the way.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <!-- Activity/Heartbeat SVG -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </div>
+              <div><div class="stars">★★★★★</div><div class="author-name">Dr. Ramesh</div><div class="author-title">Director, LifeCare Multi-Specialty Hospital</div></div>
+            </div>
+          </div>
+          
+          <div class="testimonial-card reveal" style="transition-delay:0.2s">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">The ScaleWthUs team completely transformed our social media presence. Their content planning, video reels, and community management helped us reach more local customers and generate a steady flow of daily orders.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <!-- Briefcase SVG -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </div>
+              <div><div class="stars">★★★★★</div><div class="author-name">Hungry Bites</div><div class="author-title">Tekkali, Hungry Bites </div></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal" style="transition-delay:0.1s">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">The n8n lead bot they built for us captures inquiries from WhatsApp 24/7 and books site visits automatically. We've cut our manual follow-up time by over 60%.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <!-- Home/Realestate SVG -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <div><div class="stars">★★★★★</div><div class="author-name">Arjun</div>
+              <div class="author-title">Director, ROY's Info tech</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- /#main-content -->
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <a href="#hero" class="logo" aria-label="ScaleWthUs Home">
+            <div class="logo-mark" aria-hidden="true" style="border:none;background:transparent;width:70px;height:70px; ">
+    <img src="assets/cropped_logo.jpeg"
+         alt="Logo Mark"
+         style="width:100%;height:50%;object-fit:contain;display:block; border-radius: 4px;">
+</div>
+            <img src="assets\logoXname.jpeg" alt="ScaleWthUs" style="height: 36px; object-fit: contain; border-radius: 4px;">
+          </a>
+          <p>Your end-to-end digital growth partner — websites, AI automation, and cinematic video production.</p>
+        </div>
+
+        <!-- Services column -->
+        <div class="footer-col">
+          <h5>Services</h5>
+          <a href="#services">Web Development</a>
+          <a href="#services">AI &amp; Automation</a>
+          <a href="#services">Video Production</a>
+          <a href="#services">Drone Filming</a>
+        </div>
+
+        <!-- Company column -->
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="#about">About Us</a>
+          <a href="team.html">Our Team</a>
+          <a href="work.html">Portfolio</a>
+          <a href="#blog">Blog</a>
+        </div>
+
+        <!-- Contact column -->
+        <div class="footer-col">
+          <h5>Get in Touch</h5>
+          <!-- [DEMO CONTENT] Replace with real contact details -->
+          <a href="mailto:hello@scalewthus.com">scalewthus@gmail.com</a>
+          <a href="https://wa.me/917671848424" target="_blank" rel="noopener">WhatsApp Us</a>
+          <a href="contact.html">Discovery Call</a>
+        </div>
+
+      </div><!-- /.footer-grid -->
+<center>
+      <div class="footer-bottom">
+        <!-- [DEMO CONTENT] Update year and legal links as needed -->
+        <span>© 2026 ScaleWthUs. All rights reserved.</span>
+     <div style="display:flex;gap:20px;">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-and-conditions.html">Terms of Service</a>
+        </div>
+        
+      </div>
+    </div>
+    </center>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       CHATBOT WIDGET
+  ════════════════════════════════════════════════════════════════════════ -->
+  <button id="chatbot-btn" aria-label="Open chat assistant" aria-expanded="false">💬</button>
+
+  <div id="chatbot-window" role="dialog" aria-label="ScaleWthUs chat assistant" aria-modal="true">
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <div class="chat-avatar" aria-hidden="true">🤖</div>
+        <div>
+          <div class="chat-title">ScaleBot</div>
+          <div class="chat-status">● Online – typically replies instantly</div>
+        </div>
+      </div>
+      <button class="chat-close" id="chat-close-btn" aria-label="Close chat">✕</button>
+    </div>
+    <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-label="Chat messages"></div>
+    <div class="chat-options" id="chat-options"></div>
+    <div class="chat-input-row">
+      <input type="text" id="chat-input" placeholder="Type your question…" aria-label="Chat message input">
+      <button id="chat-send" aria-label="Send message">➤</button>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       JAVASCRIPT — Deferred at end of body for performance.
+       Load order: reveal → navbar → portfolio-filter → chatbot → forms
+  ════════════════════════════════════════════════════════════════════════ -->
+  <script src="js/reveal.js"           defer></script>
+  <script src="js/navbar.js"           defer></script>
+  <script src="js/portfolio-filter.js" defer></script>
+  <script src="js/chatbot.js"          defer></script>
+  <script src="js/forms.js" defer></script>
+  <script>
+    function enableSound() {
+      const video = document.getElementById("teamVideo");
+      if (!video) return;
+      video.muted = false;
+      video.volume = 1;
+      video.play();
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const video = document.getElementById("teamVideo");
+      if (!video) return;
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            video.play().catch(() => {});
+          } else {
+            video.pause();
+          }
+        });
+      }, {
+        threshold: 0.5
+      });
+
+      observer.observe(video);
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service | ScaleWthUs</title>
+  <meta name="description" content="Read the terms and conditions governing ScaleWthUs's web development, AI automation, and video production services.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    /* ── Legal page layout ── */
+    #legal-hero {
+      padding-top: 160px;
+      padding-bottom: 16px;
+    }
+
+    #legal-content {
+      background: linear-gradient(to bottom, transparent 0%, var(--deep) 100px, var(--deep) 100%);
+      padding-top: 40px;
+      padding-bottom: 100px;
+    }
+
+    .legal-updated {
+      color: var(--gray-2);
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .legal-wrapper {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card, rgba(255,255,255,0.02));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: clamp(28px, 5vw, 56px);
+    }
+
+    .legal-wrapper h2 {
+      font-size: clamp(19px, 2.4vw, 24px);
+      font-weight: 800;
+      margin-top: 40px;
+      margin-bottom: 14px;
+      color: var(--white);
+    }
+
+    .legal-wrapper h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .legal-wrapper h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-top: 22px;
+      margin-bottom: 10px;
+      color: var(--blue-light, var(--blue));
+    }
+
+    .legal-wrapper p,
+    .legal-wrapper li {
+      color: var(--gray-1);
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    .legal-wrapper ul {
+      margin: 10px 0 10px 20px;
+      padding: 0;
+      list-style: disc;
+    }
+
+    .legal-wrapper li {
+      margin-bottom: 8px;
+    }
+
+    .legal-wrapper a {
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: var(--transition);
+    }
+
+    .legal-wrapper a:hover {
+      color: var(--blue-light, var(--blue));
+    }
+
+    .legal-toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+      margin-bottom: 8px;
+    }
+
+    .legal-toc a {
+      font-size: 13px;
+      padding: 7px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--gray-1);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .legal-toc a:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .legal-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 36px 0;
+      border: none;
+    }
+
+    /* Active nav indicator */
+    .nav-links a { position: relative; }
+    .nav-links a.active-link {
+      color: var(--white) !important;
+      font-weight: 700;
+    }
+    .nav-links a.active-link::after {
+      content: '';
+      position: absolute;
+      bottom: -6px; left: 0;
+      width: 100%; height: 2px;
+      background: var(--blue);
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo" aria-label="ScaleWthUs Home">
+        <img src="assets\logoXname.jpeg" alt="ScaleWthUs" style="height: 36px; object-fit: contain; border-radius: 4px;">
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="index.html#blog">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle light/dark theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary" id="nav-cta-quote">Get a Quote →</a>
+      </div>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button class="mobile-close" id="mobile-close" aria-label="Close menu">&times;</button>
+    <a href="index.html#services">Services</a>
+    <a href="work.html">Work</a>
+    <a href="index.html#about">About</a>
+    <a href="team.html">Team</a>
+    <a href="index.html#blog">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+    <button id="theme-toggle-mobile" class="theme-btn-mobile" aria-label="Toggle light/dark theme">
+      Theme <span>🌙</span>
+    </button>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ── PAGE HEADER ── -->
+    <section id="legal-hero">
+      <div class="container">
+        <div class="section-label">Legal</div>
+        <h1 class="section-title">Terms of Service</h1>
+        <p class="section-sub">The terms and conditions that apply when you engage ScaleWthUs for web development, AI automation, or video production services.</p>
+        <p class="legal-updated">Last updated: July 4, 2026</p>
+      </div>
+    </section>
+
+    <!-- ── TERMS CONTENT ── -->
+    <section id="legal-content" aria-labelledby="terms-title">
+      <div class="container">
+        <div class="legal-wrapper">
+
+          <div class="legal-toc" aria-label="Table of contents">
+            <a href="#acceptance">Acceptance</a>
+            <a href="#services">Services</a>
+            <a href="#quotes">Quotes &amp; Proposals</a>
+            <a href="#payment">Payment</a>
+            <a href="#revisions">Revisions</a>
+            <a href="#client-responsibilities">Client Responsibilities</a>
+            <a href="#ip">Intellectual Property</a>
+            <a href="#third-party-content">Third-Party Content</a>
+            <a href="#timelines">Timelines &amp; Delays</a>
+            <a href="#cancellation">Cancellation &amp; Refunds</a>
+            <a href="#warranty">Warranty &amp; Support</a>
+            <a href="#liability">Limitation of Liability</a>
+            <a href="#confidentiality">Confidentiality</a>
+            <a href="#termination">Termination</a>
+            <a href="#governing-law">Governing Law</a>
+            <a href="#changes">Changes</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <h2 id="acceptance">1. Acceptance of Terms</h2>
+          <p>
+            These Terms of Service ("Terms") govern your use of ScaleWthUs's website and any services you purchase or engage from us, including web development, AI &amp; automation, and video/social media production. By submitting a quote request, accepting a proposal, or making a payment to ScaleWthUs, you agree to be bound by these Terms. If you do not agree, please do not use our services.
+          </p>
+
+          <h2 id="services">2. Our Services</h2>
+          <p>ScaleWthUs offers, among other things:</p>
+          <ul>
+            <li>Website design and development</li>
+            <li>AI and workflow automation (including n8n-based systems)</li>
+            <li>Social media management</li>
+            <li>Video production and drone filming</li>
+          </ul>
+          <p>
+            The exact scope, deliverables, timeline, and pricing for any engagement will be defined in a written proposal, quote, or agreement shared with you before work begins ("the Project Scope"). These Terms apply alongside — and in the absence of conflict, in addition to — any specific written agreement for a project.
+          </p>
+
+          <h2 id="quotes">3. Quotes &amp; Proposals</h2>
+          <p>
+            Quotes provided through our contact form, email, or WhatsApp are estimates based on the information you provide and are valid for 15 days unless stated otherwise. Final pricing may be adjusted if the project scope changes after our initial assessment. Work begins only after a proposal is agreed upon, typically with an upfront deposit as outlined below.
+          </p>
+
+          <h2 id="payment">4. Payment Terms</h2>
+          <ul>
+            <li>Most projects require an upfront deposit (typically 40–50% of the total quote) before work begins, with the balance due upon completion or in milestone-based installments as agreed in the proposal.</li>
+            <li>Ongoing services (e.g., social media management, automation maintenance) are billed on a recurring basis as specified in the service agreement.</li>
+            <li>Late payments may result in a pause of work or delivery until outstanding amounts are settled.</li>
+            <li>All prices are quoted in Indian Rupees (₹) unless otherwise agreed, and are exclusive of applicable taxes unless stated.</li>
+          </ul>
+
+          <h2 id="revisions">5. Revisions</h2>
+          <p>
+            Each project includes a defined number of revision rounds as specified in the proposal. Additional revisions beyond the agreed scope may incur extra charges, which we will communicate and agree upon before proceeding.
+          </p>
+
+          <h2 id="client-responsibilities">6. Client Responsibilities</h2>
+          <p>To deliver your project on time, we ask that you:</p>
+          <ul>
+            <li>Provide timely feedback, content, and any assets (logos, images, copy, credentials) needed for the project.</li>
+            <li>Ensure you have the rights to any materials you provide us for use in your project.</li>
+            <li>Designate a single point of contact for approvals where possible, to avoid conflicting feedback.</li>
+          </ul>
+          <p>Delays in providing feedback or assets may extend the project timeline accordingly.</p>
+
+          <h2 id="ip">7. Intellectual Property</h2>
+          <ul>
+            <li>Upon full payment, you will own the final deliverables created specifically for your project (e.g., final website files, video edits, automation workflows), except where third-party licensed assets are involved (see Section 8).</li>
+            <li>ScaleWthUs retains the right to reuse general methods, frameworks, code snippets, and non-client-specific components developed during the engagement for future projects.</li>
+            <li>Unless otherwise agreed in writing, ScaleWthUs retains the right to showcase completed work (including screenshots, links, and descriptions) in our portfolio and marketing materials.</li>
+            <li>Until full payment is received, all deliverables remain the property of ScaleWthUs.</li>
+          </ul>
+
+          <h2 id="third-party-content">8. Third-Party Content &amp; Tools</h2>
+          <p>
+            Projects may incorporate third-party tools, platforms, plugins, stock assets, or APIs (e.g., hosting providers, automation platforms, stock image libraries). Such third-party components are governed by their own licenses and terms, and any ongoing subscription or licensing costs are the client's responsibility unless otherwise agreed.
+          </p>
+
+          <h2 id="timelines">9. Timelines &amp; Delays</h2>
+          <p>
+            We work diligently to meet agreed timelines. However, timelines are estimates and may be affected by factors such as delayed client feedback, scope changes, or circumstances beyond our control. We will communicate proactively if delays are expected.
+          </p>
+
+          <h2 id="cancellation">10. Cancellation &amp; Refunds</h2>
+          <ul>
+            <li>Either party may cancel a project with written notice. Work completed up to the point of cancellation will be billed accordingly.</li>
+            <li>Deposits are generally non-refundable once work has commenced, as they cover time and resources already allocated.</li>
+            <li>Refunds, if any, for undelivered work will be assessed on a case-by-case basis and communicated in writing.</li>
+          </ul>
+
+          <h2 id="warranty">11. Warranty &amp; Support</h2>
+          <p>
+            We stand behind the quality of our work. Post-launch bug fixes related to our original build are typically covered for a limited period as specified in your proposal. Ongoing maintenance, feature additions, hosting, or third-party service costs beyond that period are available as separate paid support arrangements.
+          </p>
+
+          <h2 id="liability">12. Limitation of Liability</h2>
+          <p>
+            To the fullest extent permitted by law, ScaleWthUs shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of our services or deliverables, including loss of revenue, data, or business opportunities. Our total liability for any claim arising from a project shall not exceed the total amount paid by you for that project.
+          </p>
+
+          <h2 id="confidentiality">13. Confidentiality</h2>
+          <p>
+            We treat client information, business details, and project materials shared with us as confidential, and we will not disclose them to third parties except as necessary to deliver the agreed services or as required by law.
+          </p>
+
+          <h2 id="termination">14. Termination</h2>
+          <p>
+            We reserve the right to suspend or terminate services if a client breaches these Terms, fails to make agreed payments, or engages in abusive or unlawful conduct toward our team. Upon termination, any outstanding fees for work completed become immediately due.
+          </p>
+
+          <h2 id="governing-law">15. Governing Law</h2>
+          <p>
+            These Terms are governed by the laws of India, and any disputes arising from these Terms or our services will be subject to the jurisdiction of the courts in Andhra Pradesh, India.
+          </p>
+
+          <h2 id="changes">16. Changes to These Terms</h2>
+          <p>
+            We may revise these Terms from time to time to reflect changes in our services or legal requirements. The "Last updated" date at the top of this page will reflect the most recent revision. Continued use of our services after changes take effect constitutes acceptance of the updated Terms.
+          </p>
+
+          <hr class="legal-divider">
+
+          <h2 id="contact">17. Contact Us</h2>
+          <p>If you have questions about these Terms, reach out to us:</p>
+          <ul>
+            <li>Email: <a href="mailto:scalewthus@gmail.com">scalewthus@gmail.com</a></li>
+            <li>WhatsApp: <a href="https://wa.me/917671848424" target="_blank" rel="noopener">+91 7671848424</a></li>
+            <li>Location: Tekkali, Srikakulam, Andhra Pradesh — Remote Friendly</li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#hero" class="logo" aria-label="ScaleWthUs Home">
+            <div class="logo-mark" aria-hidden="true" style="border:none;background:transparent;width:70px;height:70px; ">
+    <img src="assets/cropped_logo.jpeg"
+         alt="Logo Mark"
+         style="width:100%;height:50%;object-fit:contain;display:block; border-radius: 4px;">
+</div>
+            <img src="assets\logoXname.jpeg" alt="ScaleWthUs" style="height: 36px; object-fit: contain; border-radius: 4px;">
+          </a>
+          <p>Your end-to-end digital growth partner — websites, AI automation, and cinematic video production.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Services</h5>
+          <a href="index.html#services">Web Development</a>
+          <a href="index.html#services">AI &amp; Automation</a>
+          <a href="index.html#services">Video Production</a>
+          <a href="index.html#services">Drone Filming</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="index.html#about">About Us</a>
+          <a href="team.html">Our Team</a>
+          <a href="work.html">Portfolio</a>
+          <a href="index.html#blog">Blog</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>Get in Touch</h5>
+          <a href="mailto:scalewthus@gmail.com">scalewthus@gmail.com</a>
+          <a href="https://wa.me/+917671848424" target="_blank" rel="noopener">WhatsApp Us</a>
+          <a href="contact.html">Discovery Call →</a>
+        </div>
+
+      </div>
+<center>
+      <div class="footer-bottom">
+        <span><center>© 2026 ScaleWthUs. All rights reserved.</center></span>
+        <div style="display:flex;gap:20px;">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-and-conditions.html">Terms of Service</a>
+        </div>
+        <span><a href="privacy-policy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="terms-and-conditions.html">Terms of Service</a></span>
+      </div>
+    </div>
+    </center>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/reveal.js" defer></script>
+  <script src="js/navbar.js" defer></script>
+
+</body>
+</html>
